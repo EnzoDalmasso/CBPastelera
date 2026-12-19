@@ -1,5 +1,26 @@
 # CB Pastelera
 
+**English** · [Español](#español)
+
+## English
+
+Website for CB Pastelera, an artisan bakery in Las Parejas (Santa Fe, Argentina), with an admin panel so the owner can update texts, products and photos from her phone.
+
+It is a one-page site without a cart: orders are arranged on WhatsApp, so each inquiry button opens a chat with a pre-filled message.
+
+**Main features**
+- Catalog with category filter, gallery with accessible lightbox, WhatsApp and Google Maps links.
+- SEO: metadata, generated Open Graph image, sitemap, robots and schema.org `Bakery` data.
+- Admin panel (`/admin`) with Supabase Auth, tab-based editing designed for mobile, and images compressed to WebP in the browser before upload.
+
+**Tech stack:** Next.js 16 (App Router, Server Actions), TypeScript (strict), React 19, Tailwind CSS 4, Motion, Supabase (Auth, Postgres with RLS, Storage).
+
+> The complete documentation (setup, architecture and details) is in Spanish below.
+
+---
+
+## Español
+
 Sitio web para CB Pastelera, una pastelería artesanal de Las Parejas (Santa Fe), con un panel de administración para que la dueña actualice textos, productos y fotos desde el celular.
 
 Es una one-page sin carrito. Las consultas y pedidos se coordinan por WhatsApp, así que el sitio muestra el catálogo y cada botón de consulta abre un chat con el mensaje ya armado ("Hola! Quisiera consultar por Torta de chocolate."). Un checkout no tenía sentido para cómo vende hoy.
